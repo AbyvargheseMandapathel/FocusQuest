@@ -108,4 +108,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). To report a security problem, see [SECUR
 
 ## License
 
-[MIT](LICENSE)
+FocusQuest by [AbyvargheseMandapathel](https://github.com/AbyvargheseMandapathel).
+
+[GPL-3.0-or-later](LICENSE). You may use, change and share it, but if you distribute it or a modified version, you must:
+
+- release your source code under the same license, and
+- keep the credit to the original author and project, as set out in [NOTICE](NOTICE).

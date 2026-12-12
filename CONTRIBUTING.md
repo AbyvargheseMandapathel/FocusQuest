@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping.
+Thanks for helping. Contributions are accepted under the project's license, [GPL-3.0-or-later](LICENSE).
 
 1. Open an issue before large changes.
 2. Fork, branch and make your change.

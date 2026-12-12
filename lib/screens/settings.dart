@@ -59,6 +59,14 @@ class SettingsScreen extends StatelessWidget {
                   ),
                 ),
             ]),
+            const SizedBox(height: 24),
+            const Text(
+              'FocusQuest by AbyvargheseMandapathel\n'
+              'github.com/AbyvargheseMandapathel/FocusQuest\n'
+              'Free software under GPL-3.0-or-later. No warranty.',
+              textAlign: TextAlign.center,
+              style: TextStyle(color: muted, fontSize: 12),
+            ),
           ]),
         ),
       );
