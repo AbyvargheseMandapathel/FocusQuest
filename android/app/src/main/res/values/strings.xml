@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="blocker_description">Lets FocusQuest see which app is on screen so it can ask before you open it and block it when your time is up. It does not read screen content or send anything anywhere.</string>
+</resources>
