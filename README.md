@@ -114,3 +114,37 @@ FocusQuest by [AbyvargheseMandapathel](https://github.com/AbyvargheseMandapathel
 
 - release your source code under the same license, and
 - keep the credit to the original author and project, as set out in [NOTICE](NOTICE).
+
+<!-- openbot-details -->
+## Detailed overview
+
+- **Main language:** Dart
+- **Last updated:** 2026-12-12
+- **License:** GNU General Public License v3.0
+
+### Project structure
+
+- `.github/`
+- `.gitignore`
+- `.metadata`
+- `CHANGELOG.md`
+- `CONTRIBUTING.md`
+- `LICENSE`
+- `NOTICE`
+- `PRIVACY.md`
+- `SECURITY.md`
+- `analysis_options.yaml`
+- `android/`
+- `docs/`
+- `lib/`
+- `pubspec.lock`
+- `pubspec.yaml`
+- `test/`
+- `tool/`
+
+### Getting started
+
+```bash
+flutter pub get
+flutter run
+```
